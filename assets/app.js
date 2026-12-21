@@ -96,6 +96,7 @@
     var esc = texto.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     return esc.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
       .replace(/^\s*[\*\-]\s+/gm, '• ')
+      .replace(/(^|[^\w*])\*(?!\s)([^*\n]+?)\*(?!\w)/g, '$1<em>$2</em>')
       .replace(/^#{1,4}\s*/gm, '');
   }
   function rolar(e) {
