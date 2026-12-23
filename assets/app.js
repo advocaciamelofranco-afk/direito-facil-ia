@@ -5,7 +5,7 @@
   var URL_WORKER = 'https://chat-ia.advocaciamelofranco.workers.dev';
   var URL_INDICE = 'https://advocaciamelofranco.com.br/assets/busca.json';
   var SITE = 'https://advocaciamelofranco.com.br';
-  var WA = '5508005510109';
+  var WA = '558005510109';
   var CONVERSAO_ADS = 'AW-715325398/EM_1CND57eIcENb_i9UC';
 
   /* ---------- rastreamento do WhatsApp ---------- */
