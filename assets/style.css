@@ -132,3 +132,55 @@ h2{font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.2;letter-spacing:-.02em;ma
   .cta-in{flex-direction:column;align-items:flex-start;padding:28px}
   .secao{padding:72px 0}
 }
+
+/* Artigos */
+.art-hero{position:relative;overflow:hidden;padding:64px 0 28px}
+.art-hero-in{position:relative}
+.migalhas{font-size:.82rem;color:var(--cinza);margin:0 0 16px}
+.migalhas a{color:var(--cinza);text-decoration:none}
+.migalhas a:hover{color:var(--texto)}
+.art-h1{font-size:clamp(1.8rem,4.2vw,2.7rem);max-width:none;margin:0;letter-spacing:-.025em}
+.art-meta{color:var(--cinza);font-size:.9rem;margin:16px 0 0}
+.art-secao{padding:24px 0 40px}
+.art-corpo{font-size:1.04rem;line-height:1.75;color:#d5dae4}
+.art-corpo h2{font-size:1.55rem;margin:42px 0 12px;color:var(--texto)}
+.art-corpo h3{font-size:1.15rem;margin:28px 0 8px;color:var(--texto)}
+.art-corpo strong{color:#fff}
+.art-corpo li{margin:6px 0}
+.art-corpo table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95rem}
+.art-corpo th,.art-corpo td{border:1px solid var(--borda);padding:10px 12px;text-align:left;vertical-align:top}
+.art-corpo thead th{background:var(--painel2);color:var(--texto)}
+.art-corpo .resposta-curta{background:radial-gradient(400px 160px at 0% 0%,rgba(79,124,255,.16),transparent),var(--painel);border:1px solid #2c3a62;border-radius:14px;padding:22px 24px;margin:8px 0 28px}
+.art-corpo .resposta-tit{margin:0 0 6px;color:var(--azul-claro);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.art-corpo .resposta-curta p:last-child{margin-bottom:0}
+.art-corpo .faq-lista{margin-top:8px}
+.art-corpo .faq summary h3{display:inline;margin:0;font-size:1rem}
+.art-corpo .aviso{margin-top:28px;padding:14px 16px;border-left:3px solid var(--borda);color:var(--cinza);font-size:.88rem}
+.art-corpo .aviso p{margin:0}
+.art-corpo .cta-artigo{margin-top:28px;padding:22px 24px;border:1px solid rgba(34,197,94,.3);border-radius:14px;background:rgba(34,197,94,.07)}
+.art-corpo .cta-artigo p{margin:0 0 14px}
+.art-corpo .cta-artigo .btn{background:#16a34a;color:#fff;border:none}
+.art-corpo [class*="ferramenta"],.art-corpo .box-teste{padding:16px 18px;border:1px solid var(--borda);border-radius:12px;background:var(--painel)}
+.art-origem{margin-top:28px;font-size:.85rem;color:var(--cinza)}
+.pergunte-ia{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:40px 0;padding:28px;border:1px solid #2c3a62;border-radius:16px;background:radial-gradient(500px 200px at 0% 0%,rgba(79,124,255,.2),transparent),var(--painel)}
+.pergunte-ia p{margin:0;color:var(--cinza)}
+.pergunte-ia .pergunte-tit{color:var(--texto);font-weight:700;font-size:1.15rem;margin-bottom:6px}
+.art-mais{margin-top:20px}
+.art-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+.art-card{display:flex;flex-direction:column;gap:8px;padding:20px;border:1px solid var(--borda);border-radius:var(--raio);background:var(--painel);color:var(--texto);text-decoration:none;transition:border-color .15s,transform .15s}
+.art-card:hover{border-color:#3a4c85;transform:translateY(-2px)}
+.art-card strong{font-size:1rem;line-height:1.35}
+.art-cat{font-size:.75rem;color:var(--azul-claro);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.art-resumo{color:var(--cinza);font-size:.88rem;line-height:1.5}
+.art-card[hidden]{display:none}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 22px}
+.filtro{background:#11151c;border:1px solid var(--borda);color:#b8c0cf;border-radius:999px;padding:8px 14px;font:inherit;font-size:.85rem;cursor:pointer}
+.filtro:hover{color:#fff;border-color:#34406a}
+.filtro.ativo{background:var(--azul);border-color:var(--azul);color:#fff}
+@media (max-width:900px){.art-grade{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.art-grade{grid-template-columns:1fr}.pergunte-ia{flex-direction:column;align-items:flex-start}.art-hero{padding-top:44px}}
+.art-corpo .tabela-rolagem{overflow-x:auto;margin:20px 0}
+.art-corpo .tabela-rolagem table{margin:0}
+.art-corpo .destaque-calc{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:24px 0;padding:16px 20px;border:1px solid #2c3a62;border-radius:12px;background:var(--painel)}
+.art-corpo .destaque-calc p{margin:0}
+.art-corpo .btn-wa{background:var(--azul);color:#fff;min-height:40px;padding:0 16px}
