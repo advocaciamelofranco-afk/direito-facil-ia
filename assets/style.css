@@ -184,3 +184,7 @@ h2{font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.2;letter-spacing:-.02em;ma
 .art-corpo .destaque-calc{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:24px 0;padding:16px 20px;border:1px solid #2c3a62;border-radius:12px;background:var(--painel)}
 .art-corpo .destaque-calc p{margin:0}
 .art-corpo .btn-wa{background:var(--azul);color:#fff;min-height:40px;padding:0 16px}
+.art-corpo .resposta-pergunta{margin:0 0 10px;font-size:1.2rem;color:var(--texto)}
+.art-corpo .duvidas h3{margin:22px 0 6px;font-size:1.05rem}
+.art-corpo .duvidas p{margin:0;color:#c3c9d4}
+.menu{gap:22px}
