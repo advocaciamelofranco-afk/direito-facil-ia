@@ -27,6 +27,7 @@
   var sugestoes = raiz.querySelector('.chat-sugestoes');
   var btnNova = document.querySelector('.janela-nova');
   var boasVindas = msgs.innerHTML;
+  var janela = raiz.closest('.janela');
 
   /* ---------- busca nos artigos do site ---------- */
   var STOP = ('a o e de da do das dos em no na nos nas um uma uns umas para pra por com sem que qual quais quando como ' +
@@ -120,6 +121,7 @@
     enviando = true;
     botao.disabled = true;
     sugestoes.hidden = true;
+    if (janela) janela.classList.add('ativo');
     if (btnNova) btnNova.hidden = false;
     campo.value = '';
     ajustarAltura();
@@ -148,10 +150,13 @@
 
         if (res.length) {
           var box = el('div', 'fontes');
-          box.appendChild(el('p', null, 'Leia mais no site do escritório:'));
+          box.appendChild(el('p', null, 'Leia mais:'));
           res.forEach(function (r) {
             var a = el('a', null, r.it.t);
-            a.href = SITE + r.it.u;
+            var u = r.it.u || '';
+            if (u.indexOf('/blog/') === 0) u = '/artigos/' + u.slice(6);
+            else if (u.indexOf('/respostas/') !== 0) u = SITE + u;
+            a.href = u;
             a.target = '_blank';
             a.rel = 'noopener';
             box.appendChild(a);

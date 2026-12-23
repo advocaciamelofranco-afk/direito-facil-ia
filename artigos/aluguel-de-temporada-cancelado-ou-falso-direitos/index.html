@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="stylesheet" href="/assets/style.css?v=4">
 
 <!-- Google Analytics 4 + Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RC35Z0VK79"></script>
@@ -69,6 +69,38 @@
     <nav class="migalhas" aria-label="Você está em"><a href="/">Início</a> / <a href="/artigos/">Artigos</a> / Direito do Consumidor</nav>
     <h1 class="art-h1">Aluguel de temporada cancelado ou falso: seus direitos no fim de ano</h1>
     <p class="art-meta">Por Breno Silveira de Melo Franco, advogado · Atualizado em <time datetime="2026-12-15">15 de dezembro de 2026</time> · 6 min de leitura</p>
+    <div class="barra-ia">
+      <p class="barra-ia-tit"><span aria-hidden="true">✦</span> Pergunte para a Direito Fácil IA</p>
+      <div class="janela janela-compacta" id="chat">
+        <div class="janela-barra">
+          <span class="bolinha b1"></span><span class="bolinha b2"></span><span class="bolinha b3"></span>
+          <span class="janela-url">direito-facil.ia/chat</span>
+          <button class="janela-nova" type="button" hidden>Nova conversa</button>
+        </div>
+        <div class="chat js-chat">
+          <div class="chat-msgs" aria-live="polite">
+            <div class="msg msg-ia">
+              <p>Olá! Eu sou a <strong>Direito Fácil IA</strong>. Me conte a sua dúvida jurídica, do jeito que você falaria com um amigo. Exemplo: <em>“a empresa não pagou minhas férias, o que eu faço?”</em></p>
+            </div>
+          </div>
+          <div class="chat-sugestoes">
+            <button type="button" class="sugestao">Fui demitido e não recebi a rescisão</button>
+            <button type="button" class="sugestao">Produto com defeito: a loja tem que trocar?</button>
+            <button type="button" class="sugestao">Até que idade se paga pensão alimentícia?</button>
+            <button type="button" class="sugestao">Meu familiar foi preso em flagrante</button>
+            <button type="button" class="sugestao">Caí no golpe do Pix, e agora?</button>
+          </div>
+          <form class="chat-form" autocomplete="off">
+            <label class="sr" for="pergunta">Sua pergunta</label>
+            <textarea id="pergunta" class="chat-campo" rows="1" maxlength="700" placeholder="Escreva sua dúvida jurídica…"></textarea>
+            <button class="chat-enviar" type="submit" aria-label="Enviar pergunta">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+          <p class="chat-nota">Respostas geradas por IA, de caráter informativo. Podem conter erros e não substituem a análise de um advogado. Não digite CPF, nomes ou dados de saúde.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 <section class="art-secao">
@@ -123,7 +155,7 @@
           <p class="pergunte-tit">Ficou com alguma dúvida?</p>
           <p>Pergunte com suas palavras para a Direito Fácil IA e receba uma resposta na hora, de graça e sem cadastro.</p>
         </div>
-        <a class="btn btn-azul" href="/#chat">Perguntar para a IA <span aria-hidden="true">→</span></a>
+        <a class="btn btn-azul js-ir-chat" href="#chat">Perguntar para a IA <span aria-hidden="true">→</span></a>
       </div>
     <div class="art-mais">
       <p class="eyebrow">Leia também</p>
@@ -144,6 +176,6 @@
   </div>
 </footer>
 
-<script src="/assets/app.js?v=2" defer></script>
+<script src="/assets/app.js?v=3" defer></script>
 </body>
 </html>

@@ -24,6 +24,12 @@ if 'href="/artigos/">Artigos' not in TOPO:
     TOPO = TOPO.replace('<a href="/#faq">FAQ</a>', '<a href="/#faq">FAQ</a>\n      <a href="/artigos/">Artigos</a>')
 RODAPE = idx[idx.index('<footer class="rodape">'):idx.index('</footer>') + 9]
 JS = re.search(r'<script src="/assets/app\.js[^"]*" defer></script>', idx).group(0)
+_a = idx.index('<div class="janela" id="chat">')
+_b = idx.index('</p>', idx.index('class="chat-nota"', _a)) + 4
+_b = idx.index('</div>', _b) + 6
+_b = idx.index('</div>', _b) + 6
+JANELA = idx[_a:_b].replace('<div class="janela" id="chat">', '<div class="janela janela-compacta" id="chat">', 1)
+BARRA = '<div class="barra-ia">\n      <p class="barra-ia-tit"><span aria-hidden="true">✦</span> Pergunte para a Direito Fácil IA</p>\n      ' + JANELA + '\n    </div>'
 CSS = re.search(r'<link rel="stylesheet" href="/assets/style\.css[^"]*">', idx).group(0)
 
 def txt(h):
@@ -116,7 +122,7 @@ PERGUNTE = '''<div class="pergunte-ia">
           <p class="pergunte-tit">Ficou com alguma dúvida?</p>
           <p>Pergunte com suas palavras para a Direito Fácil IA e receba uma resposta na hora, de graça e sem cadastro.</p>
         </div>
-        <a class="btn btn-azul" href="/#chat">Perguntar para a IA <span aria-hidden="true">→</span></a>
+        <a class="btn btn-azul js-ir-chat" href="#chat">Perguntar para a IA <span aria-hidden="true">→</span></a>
       </div>'''
 
 saida = os.path.join(AQUI, 'artigos')
@@ -137,6 +143,7 @@ for i, a in enumerate(artigos):
     <nav class="migalhas" aria-label="Você está em"><a href="/">Início</a> / <a href="/artigos/">Artigos</a> / {esc(a["cat"])}</nav>
     <h1 class="art-h1">{esc(a["h1"])}</h1>
     <p class="art-meta">{meta}</p>
+    {BARRA}
   </div>
 </section>
 <section class="art-secao">
@@ -175,6 +182,7 @@ for r in respostas:
     <nav class="migalhas" aria-label="Você está em"><a href="/">Início</a> / <a href="/respostas/">Respostas jurídicas</a> / {esc(r["cat"])}</nav>
     <h1 class="art-h1">{esc(r["h1"])}</h1>
     <p class="art-meta">{meta}</p>
+    {BARRA}
   </div>
 </section>
 <section class="art-secao">
@@ -210,6 +218,7 @@ def indice(itens, base, titulo_h1, sub, titulo_seo, desc_seo, nome_ld, campo):
     <p class="selo"><span aria-hidden="true">✦</span> Conteúdo revisado por advogado</p>
     <h1 class="art-h1" style="margin:0 auto">{titulo_h1}</h1>
     <p class="hero-sub">{sub}</p>
+    <div style="text-align:left;max-width:780px;margin:0 auto">{BARRA}</div>
   </div>
 </section>
 <section class="art-secao">
@@ -250,6 +259,7 @@ conteudo = f'''<section class="art-hero">
     <p class="selo"><span aria-hidden="true">✦</span> Conteúdo revisado por advogado</p>
     <h1 class="art-h1" style="margin:0 auto">Artigos jurídicos em linguagem simples</h1>
     <p class="hero-sub">{len(artigos)} guias sobre trabalho, consumo, família, INSS e direito criminal, escritos pelo advogado Breno Silveira de Melo Franco. Leia o artigo ou faça sua pergunta para a IA.</p>
+    <div style="text-align:left;max-width:780px;margin:0 auto">{BARRA}</div>
   </div>
 </section>
 <section class="art-secao">
